@@ -104,13 +104,3 @@ Jain (Deemed-to-be University), Bangalore
 ---
 
 </div>
-
----
-
-<div align="center">
-
-### 💡 Building. Learning. Improving. One commit at a time.
-
-![Profile Views](https://komarev.com/ghpvc/?username=premhosure&color=blueviolet&style=for-the-badge)
-
-</div>
