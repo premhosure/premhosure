@@ -81,31 +81,7 @@ I'm a Full Stack Developer with a background in Information Science & Engineerin
 - Optimized MongoDB queries for product retrieval.
 - Integrated React Query for API fetching, caching and performance.
 
-### 4. AgroHelp – AI-Based Sustainable Farming Advisor
-**React.js | Python | Flask | MongoDB | TensorFlow**
-
-- Developed an AI-based agricultural assistance application.
-- Implemented crop recommendation and yield analysis.
-- Integrated plant disease detection using MobileNetV2.
-- Worked with agricultural datasets for model training and evaluation.
-
-### 5. FlowTrack – Logistics Management System
-**React.js | Vite | FastAPI | MongoDB**
-
-- Developed order and driver management modules.
-- Implemented backend APIs using FastAPI.
-- Integrated frontend components with backend services.
-- Designed MongoDB-based data management.
-
-### 6. Stock Management System
-**React.js | Spring Boot | NoSQL**
-
-- Developed an inventory management application.
-- Implemented stock management and product operations.
-- Integrated frontend and backend services.
-- Worked on database operations and inventory tracking.
-
-### 7. Handwritten Digit Recognition System
+### 4. Handwritten Digit Recognition System
 **Python | CNN | SVM | MNIST | Machine Learning**
 
 - Built a handwritten digit classification system.
@@ -113,7 +89,7 @@ I'm a Full Stack Developer with a background in Information Science & Engineerin
 - Explored CNN and SVM classification approaches.
 - Implemented digit recognition using the MNIST dataset.
 
-### 8. Misinformation Detection System
+### . Social Media Misinformation Detection System
 **Python | NLP | Machine Learning**
 
 - Developed a prototype for identifying potentially misleading content.
