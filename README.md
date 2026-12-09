@@ -103,16 +103,6 @@ Jain (Deemed-to-be University), Bangalore
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=premhosure&theme=tokyonight&hide_border=true&include_all_commits=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=premhosure&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=premhosure&theme=tokyonight&hide_border=true&layout=compact)
-
 </div>
 
 ---
