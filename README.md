@@ -1,23 +1,126 @@
-# 💫 About Me:
-👋 Hey there! I'm Prem Hosure  <br><br>🌱 I’m currently learning **Spring Boot**, **React**, and deepening my understanding of **Data Structures & Algorithms**.  <br><br>👯 I’m looking to collaborate on **internships** or anything that can help me grow as a developer.  <br><br>🤝 I’m looking for help with **career guidance** and **contributing to real-world codebases**.  <br><br>💬 Ask me about **Java**, **SQL**, and **basic web development**.  <br><br>⚡ Fun fact: I learn the most at the last moment 😄  <br><br>📫 Reach me at: **premhosure4545@gmail.com**<br>
+# 👋 Hi, I'm Prem Hosure
 
+### Full Stack Developer | Python | React.js | FastAPI | PostgreSQL
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prem_hosure) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prem-hosure) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/PremHosure45) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@PremHosure) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:premhosure4545@gmail.com)
+I'm a Full Stack Developer with a background in Information Science & Engineering, passionate about building scalable web applications, developing RESTful APIs, and solving real-world engineering problems.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&text=🚀Boot-%20up%20Style&fontAlign=50&fontSize=30&height=100" />
-</div>
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=premhosure&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=premhosure&theme=aura_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=premhosure&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🔭 Currently working on **AgriRetail – Integrated ERP & Business Management System**
+- 🌱 Exploring **Full Stack Development, Backend Engineering, and DSA**
+- 💻 Interested in building reliable, database-driven applications.
+- 🤝 Open to internships, entry-level opportunities, and open-source collaborations.
+- 💬 Ask me about **Python, JavaScript, React.js, FastAPI, SQL, and REST APIs**.
+- 📫 Reach me at: **premhosure4545@gmail.com**
 
 ---
-[![](https://visitcount.itsvg.in/api?id=premhosure&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/prem-hosure)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/premhosure)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/prem_hosure)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:premhosure4545@gmail.com)
+
+---
+
+## 💻 Technical Skills
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Backend Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+### Machine Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. AgriRetail – Integrated ERP & Business Management System
+**Tech Stack:** React.js | FastAPI | PostgreSQL | Supabase
+
+- Developing an ERP application for agricultural retail operations.
+- Implementing inventory, purchasing, sales, and billing workflows.
+- Building RESTful APIs using FastAPI.
+- Integrating backend services with a responsive React.js frontend.
+- Designing PostgreSQL database structures for transactional data management.
+
+### 2. Hand Sign Language Recognition and Conversion System
+**Tech Stack:** Python | MediaPipe | CNN | Text-to-Speech
+
+- Developing a hand gesture recognition system.
+- Using MediaPipe for hand tracking and landmark detection.
+- Applying CNN-based classification for sign recognition.
+- Converting recognized gestures into text and speech.
+
+### 3. Social Media Misinformation Detection System
+**Tech Stack:** Python | NLP | Machine Learning
+
+- Developing a machine learning-based misinformation detection system.
+- Applying text preprocessing and NLP techniques.
+- Analysing textual content to identify potentially misleading information.
+- Exploring classification techniques for misinformation identification.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology – Information Science & Engineering**
+
+Jain (Deemed-to-be University), Bangalore
+
+2026
+
+---
+
+## 📜 Certifications
+
+- IMS High Availability Large Database (HALDB) – IBM
+- Business Systems – University of Minnesota (Coursera)
+- Data Analysis and Visualization with Power BI – Microsoft & Coursera
+- Web Development in React.js – Coursera
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![](https://github-readme-stats.vercel.app/api?username=premhosure&theme=tokyonight&hide_border=true&include_all_commits=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=premhosure&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=premhosure&theme=tokyonight&hide_border=true&layout=compact)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Building. Learning. Improving. One commit at a time.
+
+![Profile Views](https://komarev.com/ghpvc/?username=premhosure&color=blueviolet&style=for-the-badge)
+
+</div>
