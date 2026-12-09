@@ -53,36 +53,149 @@ I'm a Full Stack Developer with a background in Information Science & Engineerin
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
+## 🚀 My Projects
 
-## 🚀 Featured Projects
+### 1. Adinath Agri Services – ERP System
+**React.js | FastAPI | PostgreSQL | Supabase**
 
-### 1. AgriRetail – Integrated ERP & Business Management System
-**Tech Stack:** React.js | FastAPI | PostgreSQL | Supabase
-
-- Developing an ERP application for agricultural retail operations.
-- Implementing inventory, purchasing, sales, and billing workflows.
+- Developing an integrated ERP solution for agricultural retail operations.
+- Implementing inventory, purchasing, sales and billing workflows.
 - Building RESTful APIs using FastAPI.
-- Integrating backend services with a responsive React.js frontend.
 - Designing PostgreSQL database structures for transactional data management.
 
-### 2. Hand Sign Language Recognition and Conversion System
-**Tech Stack:** Python | MediaPipe | CNN | Text-to-Speech
+### 2. Car Rental Management System
+**React.js | Node.js | MongoDB**
 
-- Developing a hand gesture recognition system.
-- Using MediaPipe for hand tracking and landmark detection.
-- Applying CNN-based classification for sign recognition.
-- Converting recognized gestures into text and speech.
+- Developed a full-stack car rental platform with user and admin modules.
+- Implemented JWT-based authentication and role-based authorization.
+- Built REST APIs for vehicle management, booking workflows and availability tracking.
+- Designed MongoDB schemas for rental transactions and inventory.
+- Developed responsive React components and frontend-backend integration.
 
-### 3. Social Media Misinformation Detection System
-**Tech Stack:** Python | NLP | Machine Learning
+### 3. E-Commerce Web Application
+**FastAPI | React.js | MongoDB**
 
-- Developing a machine learning-based misinformation detection system.
-- Applying text preprocessing and NLP techniques.
-- Analysing textual content to identify potentially misleading information.
-- Exploring classification techniques for misinformation identification.
+- Developed a modular e-commerce application.
+- Designed REST APIs for product management, cart functionality and order processing.
+- Implemented cart state management with local storage persistence.
+- Optimized MongoDB queries for product retrieval.
+- Integrated React Query for API fetching, caching and performance.
+
+### 4. AgroHelp – AI-Based Sustainable Farming Advisor
+**React.js | Python | Flask | MongoDB | TensorFlow**
+
+- Developed an AI-based agricultural assistance application.
+- Implemented crop recommendation and yield analysis.
+- Integrated plant disease detection using MobileNetV2.
+- Worked with agricultural datasets for model training and evaluation.
+
+### 5. FlowTrack – Logistics Management System
+**React.js | Vite | FastAPI | MongoDB**
+
+- Developed order and driver management modules.
+- Implemented backend APIs using FastAPI.
+- Integrated frontend components with backend services.
+- Designed MongoDB-based data management.
+
+### 6. Stock Management System
+**React.js | Spring Boot | NoSQL**
+
+- Developed an inventory management application.
+- Implemented stock management and product operations.
+- Integrated frontend and backend services.
+- Worked on database operations and inventory tracking.
+
+### 7. Handwritten Digit Recognition System
+**Python | CNN | SVM | MNIST | Machine Learning**
+
+- Built a handwritten digit classification system.
+- Applied image preprocessing techniques.
+- Explored CNN and SVM classification approaches.
+- Implemented digit recognition using the MNIST dataset.
+
+### 8. Misinformation Detection System
+**Python | NLP | Machine Learning**
+
+- Developed a prototype for identifying potentially misleading content.
+- Applied NLP-based text preprocessing.
+- Explored machine learning classification techniques.
+- Worked on suspicious-content identification.
 
 ---
+
+## 🎓 Education
+
+**Bachelor of Technology – Information Science & Engineering**
+
+Jain (Deemed-to-be University), Bangalore
+
+2026
+
+---
+## 🚀 My Projects
+
+### 1. AgriRelated - Integrated ERP & Business Management System 
+**React.js | FastAPI | PostgreSQL | Supabase**
+
+- Developing an integrated ERP solution for agricultural retail operations.
+- Implementing inventory, purchasing, sales and billing workflows.
+- Building RESTful APIs using FastAPI.
+- Designing PostgreSQL database structures for transactional data management.
+
+### 2. Car Rental Management System
+**React.js | Node.js | MongoDB**
+
+- Developed a full-stack car rental platform with user and admin modules.
+- Implemented JWT-based authentication and role-based authorization.
+- Built REST APIs for vehicle management, booking workflows and availability tracking.
+- Designed MongoDB schemas for rental transactions and inventory.
+- Developed responsive React components and frontend-backend integration.
+
+### 3. E-Commerce Web Application
+**FastAPI | React.js | MongoDB**
+
+- Developed a modular e-commerce application.
+- Designed REST APIs for product management, cart functionality and order processing.
+- Implemented cart state management with local storage persistence.
+- Optimized MongoDB queries for product retrieval.
+- Integrated React Query for API fetching, caching and performance.
+
+### 4. Stock Management System
+**React.js | Spring Boot | NoSQL**
+
+- Developed an inventory management application.
+- Implemented stock management and product operations.
+- Integrated frontend and backend services.
+- Worked on database operations and inventory tracking.
+
+### 5. Handwritten Digit Recognition System
+**Python | CNN | SVM | MNIST | Machine Learning**
+
+- Built a handwritten digit classification system.
+- Applied image preprocessing techniques.
+- Explored CNN and SVM classification approaches.
+- Implemented digit recognition using the MNIST dataset.
+
+### 6. Social Media Misinformation Detection System
+**Python | NLP | Machine Learning**
+
+- Developed a prototype for identifying potentially misleading content.
+- Applied NLP-based text preprocessing.
+- Explored machine learning classification techniques.
+- Worked on suspicious-content identification.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology – Information Science & Engineering**
+
+Jain (Deemed-to-be University), Bangalore
+
+2026
+
+---
+
 
 ## 🎓 Education
 
